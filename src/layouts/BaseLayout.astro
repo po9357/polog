@@ -13,6 +13,8 @@ const {
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const canonicalUrl = new URL(Astro.url.pathname, Astro.site).toString();
 const fullTitle = `${title} | polog`;
+const gaId = 'G-G5JSNN8DHC';
+const gaScriptUrl = 'https://www.googletagmanager.com/gtag/js?id=' + gaId;
 const faviconSvg = encodeURIComponent(
   `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#2563eb"/><text x="16" y="22" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="18" fill="#ffffff">p</text></svg>`
 );
@@ -42,6 +44,13 @@ const faviconSvg = encodeURIComponent(
     />
     <meta name="google-adsense-account" content="ca-pub-6300000817269266" />
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6300000817269266" crossorigin="anonymous"></script>
+    <script async src={gaScriptUrl}></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-G5JSNN8DHC');
+    </script>
     <title>{fullTitle}</title>
     <style is:global>
       :root {
