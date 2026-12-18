@@ -28,6 +28,8 @@ const gaScriptUrl = 'https://www.googletagmanager.com/gtag/js?id=' + gaId;
     <link rel="canonical" href={canonicalUrl} />
     <link rel="icon" type="image/png" href={avatarPath} />
     <link rel="apple-touch-icon" href={avatarPath} />
+    <link rel="sitemap" href={`${base}/sitemap-index.xml`} />
+    <link rel="alternate" type="application/rss+xml" title="polog RSS" href={`${base}/rss.xml`} />
     <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content="polog" />
     <meta property="og:title" content={fullTitle} />
@@ -278,6 +280,7 @@ const gaScriptUrl = 'https://www.googletagmanager.com/gtag/js?id=' + gaId;
         </a>
         <nav>
           <a href={`${base}/`}>홈</a>
+          <a href={`${base}/rss.xml`}>RSS</a>
           <a href="https://github.com/po9357/polog" target="_blank" rel="noopener noreferrer">GitHub</a>
         </nav>
       </div>
@@ -287,7 +290,7 @@ const gaScriptUrl = 'https://www.googletagmanager.com/gtag/js?id=' + gaId;
     </main>
     <footer>
       <div class="container">
-        © {new Date().getFullYear()} po9357 · Powered by Astro &amp; GitHub Pages
+        © {new Date().getFullYear()} po9357 · <a href={`${base}/privacy/`}>개인정보처리방침</a> · Powered by Astro &amp; GitHub Pages
       </div>
     </footer>
     <script is:inline>

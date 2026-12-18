@@ -1,0 +1,73 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<BaseLayout
+  title="개인정보처리방침"
+  description="polog 블로그의 쿠키, Google Analytics, Google AdSense 이용 및 개인정보 보호 안내"
+>
+  <article class="prose">
+    <div style="margin-bottom: 24px;">
+      <a href={`${base}/`} style="font-size: 0.9rem; color: var(--muted);">← 목록으로</a>
+      <h1 style="margin-top: 12px;">개인정보처리방침</h1>
+      <div style="color: var(--muted); font-size: 0.9rem;">시행일: 2026년 12월 18일</div>
+    </div>
+
+    <p>
+      <strong>polog</strong>(이하 "본 블로그")는 방문자의 개인정보를 소중히 여기며, 관련 법령을 준수합니다.
+      본 블로그는 정적 웹사이트(GitHub Pages)로 운영되며, 회원가입이나 댓글 등 방문자로부터 직접 개인정보를 입력받아 저장하지 않습니다.
+    </p>
+
+    <h2>1. 수집되는 정보 및 이용 목적</h2>
+    <p>
+      본 블로그는 트래픽 분석과 광고 게재를 위해 아래와 같은 제3자 서비스를 사용하며, 이 과정에서 쿠키(Cookie) 및 비식별 접속 정보(방문 페이지, 브라우저 유형, 대략적인 지역, 체류 시간 등)가 자동으로 수집될 수 있습니다.
+    </p>
+
+    <h2>2. Google Analytics 4 (GA4)</h2>
+    <p>
+      본 블로그는 콘텐츠 개선과 방문 통계 분석을 위해 Google이 제공하는 <strong>Google Analytics 4</strong>를 사용합니다.
+      수집된 데이터는 통계 목적으로만 활용되며, Google의 개인정보 보호정책에 따라 관리됩니다.
+    </p>
+    <ul>
+      <li>
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a>
+      </li>
+      <li>
+        <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">Google Analytics 차단 브라우저 부가기능</a>
+      </li>
+    </ul>
+
+    <h2>3. Google AdSense 및 쿠키 안내</h2>
+    <p>
+      본 블로그는 광고 수익을 위해 <strong>Google AdSense</strong>를 사용합니다.
+      Google 및 제3자 광고 공급업체는 방문자의 본 블로그 및 다른 웹사이트 이전 방문 기록을 기반으로 쿠키를 사용해 맞춤형 광고를 게재할 수 있습니다.
+    </p>
+    <ul>
+      <li>
+        방문자는 <a href="https://myadcenter.google.com/" target="_blank" rel="noopener noreferrer">Google 광고 센터</a>에서 맞춤형 광고를 직접 해제할 수 있습니다.
+      </li>
+      <li>
+        또는 <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer">www.aboutads.info</a>를 통해 제3자 공급업체의 맞춤형 광고용 쿠키 사용을 선택 해제할 수 있습니다.
+      </li>
+      <li>
+        웹 브라우저의 설정에서 쿠키 저장을 거부할 수도 있습니다.
+      </li>
+    </ul>
+
+    <h2>4. 외부 링크</h2>
+    <p>
+      본 블로그의 글에는 공식 문서, GitHub 저장소, 언론 기사 등 외부 웹사이트로의 링크가 포함되어 있습니다.
+      외부 사이트의 개인정보 처리 및 콘텐츠에 대해서는 본 블로그가 책임을 지지 않으므로, 해당 사이트의 개인정보처리방침을 확인해 주시기 바랍니다.
+    </p>
+
+    <h2>5. 문의처</h2>
+    <p>
+      개인정보처리방침과 관련된 문의는 아래 연락처 또는 GitHub 저장소 이슈를 통해 전달해 주세요.
+    </p>
+    <ul>
+      <li>이메일: <a href="mailto:po9357@naver.com">po9357@naver.com</a></li>
+      <li>GitHub: <a href="https://github.com/po9357/polog" target="_blank" rel="noopener noreferrer">github.com/po9357/polog</a></li>
+    </ul>
+  </article>
+</BaseLayout>

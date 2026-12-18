@@ -1,4 +1,5 @@
 import { defineConfig } from 'astro/config';
+import sitemap from '@astrojs/sitemap';
 
 function rehypeBlogEnhancements() {
   return (tree) => {
@@ -35,6 +36,7 @@ export default defineConfig({
   site: 'https://po9357.github.io',
   base: '/polog',
   output: 'static',
+  integrations: [sitemap()],
   markdown: {
     rehypePlugins: [rehypeBlogEnhancements],
   },
